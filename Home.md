@@ -2,7 +2,7 @@ Stateline is a framework for distributed [Markov Chain Monte Carlo](http://en.wi
 
 ***
 
-To get started with Stateline, please read the [Installation Guide](). The latest Doxygen documentation is available here:
+To get started with Stateline, please read the [Installation Guide](). The latest documentation is available here:
 
 * [Stateline 0.1 User Manual]()
 * [Stateline 0.1 API Reference]()
