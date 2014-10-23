@@ -14,7 +14,6 @@ $ cd ..
 $ mkdir build && cd build
 $ ./build.sh
 $ make
-$ make test
 ```
 
 To see if you've installed it correctly, you can run all the tests with `make run-test-all`.
