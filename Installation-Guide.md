@@ -1,4 +1,4 @@
-This is a installation guide for using/testing Stateline locally. For a guide on setting up Stateline in a cluster, see the [Cluster Deployment Guide](). This guide assumes that you are using Linux (other operating systems are currently not supported).
+This is a installation guide for using/testing Stateline locally. For a guide on setting up Stateline in a cluster, see the [[Cluster Deployment Guide]]. This guide assumes that you are using Linux (other operating systems are currently not supported).
 
 # Prerequisites
 This guide assumes you have [GCC](https://gcc.gnu.org/) (>= 4.8.2), [CMake](http://www.cmake.org/) (>= 2.8) and [git](http://git-scm.com/).
