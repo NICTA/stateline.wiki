@@ -1,5 +1,3 @@
-# Deploying to a cluster environment
-
 Stateline is designed for various cluster environments including Amazon EC2 and SGE clusters. These are general guidelines to follow for cluster deployment.
 
 ## Concurrency
