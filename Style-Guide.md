@@ -3,15 +3,18 @@ mostly inspired by the [Google C++ Style Guide](http://google-styleguide.googlec
 
 # Language
 * Use C++11 features where appropriate.
+   * Move semantics where possible / appropriate.
+   * Use auto wherever possible, except when it harms readibility.
+   * Use non-member std::begin and std::end for containers.
+   * Use lambda functions over std::bind
+   * Use range based for loop over index/iterator based looping
 * There is rarely a need to use a pointer.
 * If you're using a pointer, use C++11 [smart pointers](http://www.cplusplus.com/reference/memory/shared_ptr/) instead.
 * Use STL algorithms over explicit looping.
 * Does it really need to be a class/have internal state?
 * Do you really need inheritance in this circumstance? (probably not, unless you've got a container of the parent type full of different child types).
 * By default, pass function arguments by const reference and return by value.
-* Use initialisation lists in constructors.
 * Use explicit in constructors taking in one argument.
-* Move semantics where possible / appropriate.
 * Use namespaces
 * Use `#pragma once` for header guards.
 
