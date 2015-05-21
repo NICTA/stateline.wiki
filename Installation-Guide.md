@@ -3,25 +3,18 @@ This is a installation guide for using/testing Stateline locally. For a guide on
 # Prerequisites
 This guide assumes you have [GCC](https://gcc.gnu.org/) (>= 4.8.2), [CMake](http://www.cmake.org/) (>= 2.8) and [git](http://git-scm.com/).
 
-# In-source build
-If you are not contributing to Stateline, then you can install Stateline by running the following:
+# Using fetch-all
+The easiest way to build Stateline is to use the fetch-all script provided:
 
 ```sh
 $ git clone https://github.com/NICTA/stateline.git
-$ cd stateline/prereqs
-$ ./buildPrereqs
-$ cd ..
-$ mkdir build && cd build
-$ ./build.sh
-$ make
+$ cd stateline && bash fetch-all.sh
+$ cd build/debug && make -j8
 ```
 
 To see if you've installed it correctly, you can run all the tests with `make run-test-all`.
 
-Note that this will add a lot of untracked files to your git repository. If you are contributing code to Stateline, we recommend using out-of-source build.
-
-# Out-of-source build
-We recommend using out-of-source build so build files and dependencies don't clutter up your git repository.
+# Manual build
 
 ## Downloading Stateline
 Currently, the only way to obtain Stateline is to clone the GitHub repository. Run this in the directory that you want to download the Stateline source code:
