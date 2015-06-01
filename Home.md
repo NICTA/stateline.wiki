@@ -4,8 +4,4 @@ Stateline comes with a headless server that can connect with workers using [Zero
 
 ***
 
-To get started with Stateline, please read the [[Installation Guide]]. The latest documentation is available here:
-
-* [Stateline 0.1 User Manual]()
-* [Stateline 0.1 C++ API Reference]()
-* [Stateline 0.1 Python API Reference]()
+To get started with Stateline, please read the [[Installation Guide]].
