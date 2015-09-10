@@ -49,11 +49,20 @@ This represents a HELLO message from a minion who can do job types 1 and 2.
 
 ### HEARTBEAT Message
 
-A HEARTBEAT message SHOULD be sent periodically from both minion to the requester and requester to the minion. It MUST have the following format:
+A HEARTBEAT message SHOULD be sent periodically from both worker to the delegator and delegator to the worker. It MUST have the following format:
 
-* The ADDRESS contains the worker socket identity??
+* The ADDRESS contains the worker or the delegator socket identity.
 * The MESSAGE TYPE is the character "1".
 * There is no DATA.
+
+**Example**:
+```
++------+-+---+
+| 6BA1 | | 1 |
++------+-+---+
+```
+
+This is a HEARTBEAT message from a worker or delegator.
 
 ### REQUEST Message
 
