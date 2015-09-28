@@ -1,4 +1,4 @@
-# Message Format
+# Communications Protocol
 
 This is the specification for all messages sent in Stateline.
 
