@@ -1,5 +1,3 @@
-Coding Style Guidelines
-=======================
 This document contains some guidelines to contributing code to Stateline. By default, follow this guideline. For anything not covered in this guideline, refer to the [C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines).
 
 Language
